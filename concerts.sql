@@ -304,6 +304,57 @@ INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
 -- Not for Radio tour update ----------------------------------------------------------------------------------------
 UPDATE concerts SET concert_date="2026-11-12" WHERE concert_id=19;
 
+-- Vansire tour update ----------------------------------------------------------------------------------------
+INSERT INTO artists (artist_name) VALUES
+("Ann Annie");
+
+INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
+(31, 57, "opener");
+
+UPDATE concerts SET tour_name="Taking Solace Tour" WHERE concert_id=31;
+
+-- Steve Lacy ----------------------------------------------------------------------------------------
+INSERT INTO artists (artist_name) VALUES
+("Steve Lacy");
+
+INSERT INTO concerts (concert_date, ticket_price, tour_name, venue_id) VALUES
+("2025-02-12", 184, "Oh yeah? Tour", 6);
+
+INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
+(33, 58, "headliner");
+
+UPDATE concerts SET concert_date="2026-11-28" WHERE concert_id=33;
+
+-- Vacations ----------------------------------------------------------------------------------------
+INSERT INTO artists (artist_name) VALUES
+("Vacations");
+
+INSERT INTO concerts (concert_date, ticket_price, tour_name, venue_id) VALUES
+("2027-03-27", 54.60, "Pursuit of Anything Tour", 9);
+
+INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
+(34, 59, "headliner");
+
+-- Lizzy McAlpine ----------------------------------------------------------------------------------------
+INSERT INTO artists (artist_name) VALUES
+("Lizzy McAlpine");
+
+INSERT INTO concerts (concert_date, ticket_price, tour_name, venue_id) VALUES
+("2027-07-17", 65.18, "Pursuit of Anything Tour", 1);
+
+INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
+(35, 60, "headliner");
+
+-- Zach Bryan ----------------------------------------------------------------------------------------
+INSERT INTO artists (artist_name) VALUES
+("Zach Bryan");
+
+INSERT INTO concerts (concert_date, ticket_price, tour_name, venue_id) VALUES
+("2027-07-24", 53, "YOUNG MANHOOD AND OTHER DONATABLE ORGANS Tour", 1);
+
+INSERT INTO concert_artists (concert_id, artist_id, artist_role) VALUES
+(36, 61, "headliner");
+
 ----------------------------------------------------------------------------------------
 SELECT a.artist_id, a.artist_name, ca.artist_role, c.concert_id, c.tour_name, c.concert_date FROM artists a
 JOIN concert_artists ca ON a.artist_id = ca.artist_id
