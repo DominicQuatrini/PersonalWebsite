@@ -1,5 +1,5 @@
 # Personal Website
-A personal website created to practice basic HTML, CSS, JS, and SQL fundamentals.
+A personal website created to practice web development fundamentals using HTML, CSS, JS, and SQL.
 
 ## Overview
 **Frontend:** Personal home page and concerts page with a Leaflet map that renders venue markers, popups with specific concert details, a custom reset-view button, and fun fact stats.
