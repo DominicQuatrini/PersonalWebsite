@@ -1,8 +1,8 @@
 # Personal Website
-A personal website created to practice web development fundamentals using HTML, CSS, JS, and SQL.
+A personal website created to learn and practice web development fundamentals using HTML, CSS, JS, and SQL. 
 
 ## Overview
-**Frontend:** Personal home page and concerts page with a Leaflet map that renders venue markers, popups with specific concert details, a custom reset-view button, and fun fact stats box.
+**Frontend:** Personal home `index.html` and `concerts.html` pages with custom JS navbar and footer components, responsive design via CSS media queries for mobile, tablet, and desktop, and a Leaflet map that renders venue markers, popups with specific concert details, a custom reset-view button, and fun fact stats box.
 
 **Backend:** Cloudflare Pages Function `onRequest` querying D1 and returning data as JSON for Leaflet map.
 
